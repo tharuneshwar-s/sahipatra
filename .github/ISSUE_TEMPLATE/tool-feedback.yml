@@ -1,0 +1,33 @@
+name: Tool bug or suggestion
+description: A PDF, image or document tool misbehaved, or you want a new tool
+title: "[Tool] "
+labels: ["tool-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: Please don't attach private documents. Describe the problem, or share a harmless sample file.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Bug in an existing tool, Request a new tool]
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name or link
+      placeholder: e.g. https://sahipatra.in/tools/pdf-compress/
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened, or what should the new tool do?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone/computer and browser
+      placeholder: e.g. Redmi Note 12, Chrome

@@ -5,7 +5,7 @@
 <h1 align="center">SahiPatra</h1>
 
 <p align="center">
-  <b>Exam photos, signatures and PDFs at the exact size, right on your phone.</b><br>
+  <b>Exam photos and signatures at the exact size, plus 48 free PDF, image and document tools, all on your phone.</b><br>
   Free · No sign-up · Nothing is uploaded · Works offline
 </p>
 
@@ -61,10 +61,28 @@ Most "photo resizer" sites make you guess the numbers, upload your face to their
 Every kit is checked against the official notification and links to its source.
 Browse them all at **[sahipatra.in/exams](https://sahipatra.in/exams/)**, or check whether a file you already have will be accepted at **[sahipatra.in/exams/check](https://sahipatra.in/exams/check/)**.
 
-## Help us cover more exams
+## 48 more free tools: PDF, image and document
+
+The same private engine handles everyday paperwork too. Every tool runs in your browser, with no upload, no watermark and no sign-up.
+
+| What you need | Tools |
+|---|---|
+| **Convert to PDF** | [Image → PDF](https://sahipatra.in/tools/image-to-pdf/) · [Word → PDF](https://sahipatra.in/tools/docx-to-pdf/) · [Excel → PDF](https://sahipatra.in/tools/xlsx-to-pdf/) · [PowerPoint → PDF](https://sahipatra.in/tools/pptx-to-pdf/) · [CSV → PDF](https://sahipatra.in/tools/csv-to-pdf/) · [Text → PDF](https://sahipatra.in/tools/text-to-pdf/) |
+| **Convert from PDF** | [PDF → Word](https://sahipatra.in/tools/pdf-to-docx/) · [PDF → Excel](https://sahipatra.in/tools/pdf-to-xlsx/) · [PDF → images](https://sahipatra.in/tools/pdf-to-images/) · [PDF → text](https://sahipatra.in/tools/pdf-to-text/) · [PDF → HTML](https://sahipatra.in/tools/pdf-to-html/) · [PDF → TIFF](https://sahipatra.in/tools/pdf-to-tiff/) |
+| **Shrink & resize** | [Compress PDF](https://sahipatra.in/tools/pdf-compress/) · [Resize image to KB/pixels](https://sahipatra.in/tools/image-resize/) · [Signature/thumb mark](https://sahipatra.in/tools/image-thumbmark/) |
+| **Organise pages** | [Merge](https://sahipatra.in/tools/pdf-merge/) · [Split](https://sahipatra.in/tools/pdf-split/) · [Reorder](https://sahipatra.in/tools/pdf-organize/) · [Delete pages](https://sahipatra.in/tools/pdf-delete/) · [Extract pages](https://sahipatra.in/tools/pdf-extract/) · [Rotate](https://sahipatra.in/tools/pdf-rotate/) · [Crop](https://sahipatra.in/tools/pdf-crop/) · [Flip](https://sahipatra.in/tools/pdf-flip/) · [Interleave scans](https://sahipatra.in/tools/pdf-alternate/) · [Pages per sheet](https://sahipatra.in/tools/pdf-nup/) · [Blank PDF](https://sahipatra.in/tools/pdf-create-blank/) |
+| **Edit & sign** | [Edit PDF](https://sahipatra.in/tools/pdf-edit/) · [Sign](https://sahipatra.in/tools/pdf-sign/) · [Fill forms](https://sahipatra.in/tools/pdf-fill-form/) · [Flatten](https://sahipatra.in/tools/pdf-flatten/) · [Watermark](https://sahipatra.in/tools/pdf-watermark/) · [Page numbers](https://sahipatra.in/tools/pdf-page-numbers/) · [Header & footer](https://sahipatra.in/tools/pdf-header-footer/) · [Bates numbering](https://sahipatra.in/tools/pdf-bates/) · [Invert colours](https://sahipatra.in/tools/pdf-invert/) |
+| **Scan & handwriting** | [OCR (make searchable)](https://sahipatra.in/tools/pdf-ocr/) · [Handwriting → searchable PDF](https://sahipatra.in/tools/pdf-handwriting-ocr/) · [Handwritten notes → PDF](https://sahipatra.in/tools/pdf-handwriting/) · [Text → handwriting](https://sahipatra.in/tools/text-handwriting/) |
+| **Privacy & security** | [Redact](https://sahipatra.in/tools/pdf-redact/) · [Password-protect](https://sahipatra.in/tools/pdf-encrypt/) · [Unlock](https://sahipatra.in/tools/pdf-unlock/) · [Strip hidden data](https://sahipatra.in/tools/pdf-privacy/) · [Edit metadata](https://sahipatra.in/tools/pdf-metadata/) · [Copy metadata](https://sahipatra.in/tools/pdf-metadata-copy/) |
+| **Check & compare** | [Compare two PDFs](https://sahipatra.in/tools/pdf-compare/) · [Analyse PDF](https://sahipatra.in/tools/pdf-analyze/) · [File fingerprint (hash)](https://sahipatra.in/tools/file-fingerprint/) |
+
+See every tool at **[sahipatra.in](https://sahipatra.in/)**.
+
+## Requests and feedback
 
 - **Need an exam that isn't listed?** → [Request an exam](../../issues/new?template=exam-request.yml)
 - **Did a file get rejected, or do the rules look out of date?** → [Report a wrong size](../../issues/new?template=wrong-size.yml)
+- **Found a bug in a tool, or want a new one?** → [Report a problem or suggest a tool](../../issues/new?template=tool-feedback.yml)
 
 Requests with a link to the official notification PDF get added fastest.
 
