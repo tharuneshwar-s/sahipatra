@@ -65,6 +65,14 @@ Browse them all at **[sahipatra.in/exams](https://sahipatra.in/exams/)**, or che
 
 The same private engine handles everyday paperwork too. Every tool runs in your browser, with no upload, no watermark and no sign-up.
 
+<p align="center">
+  <img src="assets/tools-home-drop-framed.png" width="100%" alt="Drop any file and SahiPatra suggests the right tool">
+</p>
+<p align="center">
+  <img src="assets/tools-merge-framed.png" width="49%" alt="Merge PDF: three documents merged into one on the phone">
+  <img src="assets/tools-image-to-pdf-framed.png" width="49%" alt="Photo to PDF in one tap">
+</p>
+
 | What you need | Tools |
 |---|---|
 | **Convert to PDF** | [Image → PDF](https://sahipatra.in/tools/image-to-pdf/) · [Word → PDF](https://sahipatra.in/tools/docx-to-pdf/) · [Excel → PDF](https://sahipatra.in/tools/xlsx-to-pdf/) · [PowerPoint → PDF](https://sahipatra.in/tools/pptx-to-pdf/) · [CSV → PDF](https://sahipatra.in/tools/csv-to-pdf/) · [Text → PDF](https://sahipatra.in/tools/text-to-pdf/) |
