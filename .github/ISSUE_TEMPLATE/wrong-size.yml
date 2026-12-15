@@ -1,0 +1,39 @@
+name: Report a wrong size or rejected file
+description: A file made with SahiPatra was rejected, or an exam's rules look out of date
+title: "[Wrong size] "
+labels: ["wrong-size"]
+body:
+  - type: markdown
+    attributes:
+      value: Please don't attach your actual photo or signature. Describe the problem instead.
+  - type: input
+    id: exam
+    attributes:
+      label: Exam
+      placeholder: e.g. JEE Main
+    validations:
+      required: true
+  - type: dropdown
+    id: file
+    attributes:
+      label: Which file?
+      options: [Photo, Signature, Thumb impression, Document / PDF, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: What happened?
+      description: The exact error message from the exam portal, if there was one.
+      placeholder: "Portal said: Photo size must be between 10 KB and 200 KB"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official rule (optional)
+  - type: input
+    id: device
+    attributes:
+      label: Phone/computer and browser
+      placeholder: e.g. Redmi Note 12, Chrome

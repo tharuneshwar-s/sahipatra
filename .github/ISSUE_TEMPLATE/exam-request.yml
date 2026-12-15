@@ -1,0 +1,30 @@
+name: Request an exam
+description: Ask for a new exam kit to be added to SahiPatra
+title: "[Exam request] "
+labels: ["exam-request"]
+body:
+  - type: input
+    id: exam
+    attributes:
+      label: Exam name
+      placeholder: e.g. SSC Selection Post Phase XIV, KCET 2027
+    validations:
+      required: true
+  - type: input
+    id: notification
+    attributes:
+      label: Link to the official notification or bulletin (PDF)
+      description: The page that lists photo and signature sizes. This is the fastest way to get it added.
+      placeholder: https://
+  - type: textarea
+    id: rules
+    attributes:
+      label: Upload rules, if you know them
+      placeholder: |
+        Photo: 20–50 KB, JPG, 200 × 230 px
+        Signature: 10–20 KB, JPG, 140 × 60 px
+  - type: input
+    id: deadline
+    attributes:
+      label: Application deadline
+      placeholder: e.g. 15 Jan 2027
